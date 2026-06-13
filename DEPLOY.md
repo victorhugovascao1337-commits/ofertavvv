@@ -26,9 +26,9 @@ Preview):
 | ----------------------------- | ---------------------------------------------------- |
 | `DUTTYFY_URL`                 | a URL encriptada do Duttyfy                          |
 | `UTMIFY_API_TOKEN`            | o token da API da Utmify                             |
-| `FB_PIXEL_ID`                 | `1168881985393738`                                  |
+| `FB_PIXEL_ID`                 | `999487862970348`                                   |
 | `FB_CAPI_TOKEN`               | o token da Conversions API do Facebook (secreto)    |
-| `SUPABASE_URL`                | `https://lkagzshiwxjisuljpnhy.supabase.co`          |
+| `SUPABASE_URL`                | `https://zxnajinzijyszefbcnwu.supabase.co`          |
 | `SUPABASE_SERVICE_ROLE_KEY`   | a *service role key* do Supabase (secreta)          |
 
 **Não** defina `PORT` (o Vercel ignora). Os valores estão no seu `checkout/.env`

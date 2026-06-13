@@ -80,7 +80,7 @@
   // ---------------------------------------------------------------------------
   // 2) Pixel da Utmify
   // ---------------------------------------------------------------------------
-  window.pixelId = "6a2b8820788e194c6a8d82fb";
+  window.pixelId = "6a2cac1757a3e0aadadb77c4";
   var u = document.createElement("script");
   u.setAttribute("async", "");
   u.setAttribute("defer", "");
@@ -99,6 +99,6 @@
     t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
   }(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
 
-  window.fbq("init", "1515956179949480");
+  window.fbq("init", "999487862970348");
   window.fbq("track", "PageView");
 })();
